@@ -83,13 +83,13 @@ then type into the console of run.cmd your skript name (the name of the file you
 ## how do i use the commands?
 there are a lot of uses i can show you some uses
 
-`write file.txt hello world
-open file.txt`
+`write file.txt hello world`
+`open file.txt`
 this will write hello world into file.txt and open it
 
 if you want to clear or delete it do this:
-`delete file.txt
-fileclear file.txt`
+`delete file.txt`
+`fileclear file.txt`
 
 if you want to know the hash of file.txt do this:
 `hash file.txt`
@@ -113,43 +113,43 @@ say $varriablename`
 Note: Varriables always begin with $
 
 Set varriables:
-`set name varriable
-say $name`
+`set name varriable`
+`say $name`
 or for user input:
-`set /ui name
-say $name`
+`set /ui name`
+`say $name`
 
 Time and Date:
-`Time timee
-say $timee
-Date datee
-say $datee`
+`Time timee`
+`say $timee`
+`Date datee`
+`say $datee`
 wait
 `wait 10`
 
 system and network info:
-`sysinf
-cpuinf
-meminf
-netstat
-ipget
-netipget`
+`sysinf`
+`cpuinf`
+`meminf`
+`netstat`
+`ipget`
+`netipget`
 
 network commands:
-`curl
-ping`
+`curl`
+`ping`
 download sth:
 `down https://example.com/file.txt C:\path\for\download`
 open an url:
 `url https://example.com/`
 
 if and else:
-`randomnomvar name 1 10
-if $name = 1
-    say You Won :D
-else
-    say you lost :( better luck next time
-    end`
+`randomnomvar name 1 10`
+`if $name = 1`
+`    say You Won :D`
+`else`
+`    say you lost :( better luck next time`
+`    end`
 
 Notifikations:
 System Notifikation:
@@ -158,9 +158,9 @@ App notifikation:
 `appmsg appname title message`
 
 loops:
-`point 1
-say this is a loop
-returnto 1`
+`point 1`
+`say this is a loop
+`returnto 1`
 
 terminal commands:
 `term echo hello world`
@@ -169,3 +169,5 @@ more commands:
 `ren` (rename file)
 `rboot` (reboot)
 `shutdown` (shutdown)
+
+there are still more commands that i will not list
