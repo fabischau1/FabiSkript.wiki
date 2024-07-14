@@ -71,7 +71,7 @@ fabi skript has some commands here is a list:
 ## how to install fabiskript?
 first put all the files you download on the page [FabiSkript Page](https://fabischau1.github.io/FabiSkript/)
 then you put them all in 1 folder
-then you run library installer.bat
+then you run library_installer.bat
 then your done with the installation
 
 ## how do i use fabiskript?
