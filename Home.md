@@ -67,6 +67,19 @@ fabi skript has some commands here is a list:
 * appmsg
 * jsonr
 * jsonw
+* readli
+* elif
+* checkread
+* password
+* uinbox
+* runuinbox
+* uinsay
+* uinbutten
+* uinscale
+* uinlist
+* uinradio
+* uincheck
+* uinenter
 
 ## how to install fabiskript?
 first put all the files you download on the page [FabiSkript Page](https://fabischau1.github.io/FabiSkript/)
